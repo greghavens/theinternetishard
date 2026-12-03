@@ -4,9 +4,39 @@ window.PROJECTS = [
     "name": "OpenRigCue",
     "kind": "github",
     "tag": "SIMULATION & MOTION CONTROL",
-    "description": "Linux-native telemetry and motion control for racing and flight simulators.",
-    "detail": "Turn game telemetry into motion-platform cues, bass-shaker effects, wind, LEDs, belt tensioning, and VR motion compensation. Supports racing and flight simulators, including Windows games through Steam Proton. Get started with the Linux x86-64 AppImage or build from source.",
-    "url": "https://github.com/greghavens/openrigcue"
+    "description": "Linux game telemetry and motion control, with a prebuilt x86-64 AppImage.",
+    "detail": "Turn game telemetry into motion-platform cues, bass-shaker effects, wind, LEDs, belt tensioning, and VR motion compensation. Supports racing and flight simulators, including Windows games through Steam Proton. Free, early-stage software; build from source.",
+    "url": "https://github.com/greghavens/openrigcue",
+    "website": "https://openrigcue.com/"
+  },
+  {
+    "id": "zebraglass",
+    "name": "ZebraGlass",
+    "kind": "website",
+    "tag": "IPTV PLAYER",
+    "description": "Watch live TV with a full program guide, GPU upscaling, and surround audio. Also supports Plex Media Server.",
+    "url": "https://zebraglass.app/",
+    "website": "https://zebraglass.app/"
+  },
+  {
+    "id": "the-metal-indexes",
+    "name": "The Metal Indexes",
+    "kind": "website",
+    "tag": "HEAVY METAL DIRECTORY",
+    "description": "Explore regional metal scenes, find new bands to listen to, and discover shows worth going to.",
+    "url": "https://txmetalindex.com/",
+    "website": "https://txmetalindex.com/",
+    "websiteLabel": "Texas Metal Index",
+    "detailPage": true
+  },
+  {
+    "id": "atlasvigilantiae",
+    "name": "Atlas Vigilantiae",
+    "kind": "website",
+    "tag": "PUBLIC RESEARCH ATLAS",
+    "description": "Explore the surveillance supply chain through source-linked records and documented relationships between organizations.",
+    "url": "https://atlasvigilantiae.com/",
+    "website": "https://atlasvigilantiae.com/"
   },
   {
     "id": "protomire",
@@ -14,7 +44,7 @@ window.PROJECTS = [
     "kind": "github",
     "tag": "MODEL DEVELOPMENT",
     "description": "A dedicated IDE for the complete model lifecycle, built on Code – OSS.",
-    "detail": "Organize research, datasets, recipes, training, evaluation, and exports in one model project. Includes a native MCP server and shared operations for humans and agents.",
+    "detail": "Organize research, datasets, recipes, training, evaluation, and exports in one model project. Includes a native MCP server and shared operations for humans and agents. In development; the repository documents acceptance and packaging status.",
     "url": "https://github.com/greghavens/protomire"
   },
   {
@@ -24,7 +54,8 @@ window.PROJECTS = [
     "tag": "AI AGENT PLATFORM",
     "description": "A multi-channel agent platform with policy enforcement below the LLM layer.",
     "detail": "Connect agents to messaging channels and multiple model providers. A deterministic policy engine, classification gates, taint tracking, and audit logs govern how information flows. The Reef supplies skills and plugins.",
-    "url": "https://github.com/greghavens/triggerfish"
+    "url": "https://github.com/greghavens/triggerfish",
+    "website": "https://trigger.fish/"
   },
   {
     "id": "workhub",
@@ -40,8 +71,8 @@ window.PROJECTS = [
     "name": "Moonshiner",
     "kind": "github",
     "tag": "TRAINING DATA",
-    "description": "Run Moonshiner’s included tasks through one LLM to produce training traces for another.",
-    "detail": "Moonshiner ships a task corpus for coding, tool use, and instruction following. Choose a teacher LLM, run the included tasks, and collect structured traces for training a student model. Review, retries, and optional Hugging Face publishing support that workflow.",
+    "description": "From seed tasks to judged model traces and training-ready datasets.",
+    "detail": "Author seeds, generate trajectories, judge the results, retry rejected traces, and publish accepted data to Hugging Face. Independent queues handle authoring, tracing, review, formatting, and publication.",
     "url": "https://github.com/greghavens/moonshiner"
   },
   {
@@ -49,8 +80,8 @@ window.PROJECTS = [
     "name": "VCF Agent Skills",
     "kind": "github",
     "tag": "VMWARE CLOUD FOUNDATION",
-    "description": "28 version-aware agent skills for VMware Cloud Foundation 9.0, 9.1, and 9.1.1.",
-    "detail": "Give Windsurf, Claude, Codex, Triggerfish, or OpenClaw version-specific VCF references, from NSX and vSAN to VKS and VCF Automation.",
+    "description": "28 version-aware agent skills for VCF 9.0, 9.1, and 9.1.1.",
+    "detail": "Ready-to-install skills for Windsurf, Claude, Codex, Triggerfish, and OpenClaw. Covers VMware infrastructure and documented Dell integrations, with version-scoped references and source citations.",
     "url": "https://github.com/greghavens/vcf-9-x-skills"
   },
   {
@@ -58,9 +89,13 @@ window.PROJECTS = [
     "name": "Fabletron",
     "kind": "github",
     "tag": "MODEL & EVALUATION",
-    "description": "A Nemotron fine-tune for agentic coding and tool use, with evaluation tooling.",
+    "description": "A Nemotron fine-tune for agentic coding and tool use, with evaluation tools and LoRA, GGUF, NVFP4, MLX, and BF16 builds.",
     "detail": "QLoRA training on Fable-5 traces, a delta-versus-base evaluation harness, and conversion assets for published model formats. Includes MLX resources for Apple Silicon and serving paths for Linux.",
-    "url": "https://github.com/greghavens/fabletron"
+    "url": "https://github.com/greghavens/fabletron",
+    "homepageKinds": [
+      "model"
+    ],
+    "keywords": "LoRA GGUF NVFP4 MLX BF16"
   },
   {
     "id": "jev-graph-builder",
@@ -77,7 +112,7 @@ window.PROJECTS = [
     "kind": "github",
     "tag": "AGENT RELIABILITY",
     "description": "Check an assistant’s final claims against the work it actually performed.",
-    "detail": "Flags unverified claims, weasel words, and omissions of failures. Uses TypeSafe’s Jev to ask for a grounded correction in Claude Code, Codex, pi, or OpenCode.",
+    "detail": "Flags unverified claims, weasel words, and omissions of failures. Uses TypeSafe’s Jev and integrates with Claude Code, Codex, pi, and OpenCode to request a grounded correction.",
     "url": "https://github.com/greghavens/jev-no-bullshit"
   },
   {
@@ -86,7 +121,7 @@ window.PROJECTS = [
     "kind": "github",
     "tag": "AGENT GUARDRAILS",
     "description": "Check whether a proposed tool call stays within the agreed scope.",
-    "detail": "A PreToolUse hook asks Jev whether the call matches what the user requested or agreed to. The hook explains a denial when it gets one, but errors let the call proceed. It supplements the host’s permissions rather than replacing them.",
+    "detail": "A PreToolUse hook asks Jev whether the call matches what the user requested or agreed to. Out-of-scope calls are denied with a reason. The repository contains integrations, examples, and tests.",
     "url": "https://github.com/greghavens/jev-scope-control"
   },
   {
@@ -95,7 +130,7 @@ window.PROJECTS = [
     "kind": "github",
     "tag": "SKILLS & PLUGINS",
     "description": "The public skill and plugin registry for Triggerfish.",
-    "detail": "Browse the skill and plugin catalogs or use the contribution guide to package a Triggerfish extension.",
+    "detail": "A static catalog served through GitHub Pages. Contributions are submitted as pull requests, validated, and published as JSON indexes for discovery by Triggerfish.",
     "url": "https://github.com/greghavens/reef-registry"
   },
   {
@@ -123,7 +158,8 @@ window.PROJECTS = [
     "tag": "PEFT ADAPTER",
     "description": "The fine-tuning adapter behind the Fabletron model family.",
     "detail": "A QLoRA delta for Nemotron-3-Super-120B-A12B trained on the pi_agent split of Fable-5 traces. Apply it to the base model or explore the merged formats. Upstream model and dataset license conditions apply.",
-    "url": "https://huggingface.co/greghavens/fabletron-nemotron-3-super-120b"
+    "url": "https://huggingface.co/greghavens/fabletron-nemotron-3-super-120b",
+    "homepage": false
   },
   {
     "id": "fabletron-nemotron-3-super-120b-GGUF",
@@ -132,7 +168,8 @@ window.PROJECTS = [
     "tag": "LLAMA.CPP / LM STUDIO",
     "description": "A GGUF export for running Fabletron with compatible local runtimes.",
     "detail": "The Q4_K_M build packages the merged fine-tune for llama.cpp and LM Studio. Requires a runtime that supports the Nemotron hybrid architecture; the model card includes evaluation results and requirements.",
-    "url": "https://huggingface.co/greghavens/fabletron-nemotron-3-super-120b-GGUF"
+    "url": "https://huggingface.co/greghavens/fabletron-nemotron-3-super-120b-GGUF",
+    "homepage": false
   },
   {
     "id": "fabletron-nemotron-3-super-120b-NVFP4",
@@ -141,7 +178,8 @@ window.PROJECTS = [
     "tag": "NVIDIA BLACKWELL",
     "description": "Fabletron in NVIDIA ModelOpt FP4 format for Blackwell serving.",
     "detail": "Designed for the vLLM / TensorRT-LLM serving path. The model card provides the verified vLLM configuration, runtime details, and evaluation comparisons.",
-    "url": "https://huggingface.co/greghavens/fabletron-nemotron-3-super-120b-NVFP4"
+    "url": "https://huggingface.co/greghavens/fabletron-nemotron-3-super-120b-NVFP4",
+    "homepage": false
   },
   {
     "id": "fabletron-nemotron-3-super-120b-MLX-4bit",
@@ -150,7 +188,8 @@ window.PROJECTS = [
     "tag": "APPLE SILICON",
     "description": "A four-bit MLX export of Fabletron for Apple Silicon workflows.",
     "detail": "A quantized export for mlx-lm. Check the model card and source repository for architecture support, available patches, and memory requirements before running it.",
-    "url": "https://huggingface.co/greghavens/fabletron-nemotron-3-super-120b-MLX-4bit"
+    "url": "https://huggingface.co/greghavens/fabletron-nemotron-3-super-120b-MLX-4bit",
+    "homepage": false
   },
   {
     "id": "fabletron-nemotron-3-super-120b-BF16",
@@ -159,7 +198,8 @@ window.PROJECTS = [
     "tag": "MERGED WEIGHTS",
     "description": "The full-precision merged model behind the quantized Fabletron exports.",
     "detail": "The LoRA delta merged into Nemotron-3-Super-120B-A12B, in BF16 for Transformers. This is the reference master used to produce the GGUF, NVFP4, and MLX variants.",
-    "url": "https://huggingface.co/greghavens/fabletron-nemotron-3-super-120b-BF16"
+    "url": "https://huggingface.co/greghavens/fabletron-nemotron-3-super-120b-BF16",
+    "homepage": false
   },
   {
     "id": "Qwen3.8-27B-bnb-4bit",
@@ -230,7 +270,7 @@ window.PROJECTS = [
     "kind": "space",
     "tag": "INTERACTIVE EXPLORER",
     "description": "Browse, search, and export agentic coding trajectories.",
-    "detail": "A Gradio interface with dataset summaries, trajectory minimaps, syntax-highlighted tool calls, edit diffs, and filtered JSONL export.",
+    "detail": "A Gradio interface with dataset summaries, trajectory minimaps, syntax-highlighted tool calls, edit diffs, and filtered JSONL export. Open the Space to check its current runtime availability.",
     "url": "https://huggingface.co/spaces/greghavens/kimi-k3-trace-explorer"
   },
   {
@@ -238,8 +278,8 @@ window.PROJECTS = [
     "name": "Fable 5 Trace Explorer",
     "kind": "space",
     "tag": "INTERACTIVE EXPLORER",
-    "description": "Explore Fable 5 coding traces with trajectory maps, tool calls, edit diffs, and JSONL export.",
-    "detail": "A Gradio interface for inspecting agent trajectories and exporting filtered subsets.",
+    "description": "Browse, search, and export agentic coding trajectories.",
+    "detail": "A Gradio interface with dataset summaries, trajectory minimaps, syntax-highlighted tool calls, edit diffs, and filtered JSONL export. Open the Space to check its current runtime availability.",
     "url": "https://huggingface.co/spaces/greghavens/fable-5-trace-explorer"
   }
 ];

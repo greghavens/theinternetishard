@@ -369,9 +369,11 @@
     ],
     "status": "Research artifacts derived from an upstream base model and dataset. The combined upstream license conditions apply; the model cards describe them.",
     "related": [
+      "fabletron-nemotron-3-super-120b",
       "fabletron-nemotron-3-super-120b-GGUF",
       "fabletron-nemotron-3-super-120b-MLX-4bit",
-      "fabletron-nemotron-3-super-120b-NVFP4"
+      "fabletron-nemotron-3-super-120b-NVFP4",
+      "fabletron-nemotron-3-super-120b-BF16"
     ]
   },
   "reef-registry": {

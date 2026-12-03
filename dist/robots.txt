@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://theinternetishard.com/sitemap.xml
